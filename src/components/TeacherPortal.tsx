@@ -394,14 +394,22 @@ export const TeacherPortal: React.FC<TeacherPortalProps> = ({
                     className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
                   />
                 </div>
-                <div className="mt-3 flex justify-end">
-                  <button
-                    onClick={handleToggleSelectAllCoordinators}
-                    className="px-4 py-2 text-sm rounded-lg border border-gray-300 text-gray-700 hover:bg-gray-100"
-                  >
-                    {allFilteredCoordinatorsSelected ? 'Deselect All' : 'Select All'}
-                  </button>
-                </div>
+              <div className="mt-3 flex justify-between items-center">
+                <button
+                  onClick={handleToggleSelectAllCoordinators}
+                  className="px-4 py-2 text-sm rounded-lg border border-gray-300 text-gray-700 hover:bg-gray-100"
+                >
+                  {allFilteredCoordinatorsSelected ? 'Deselect All' : 'Select All'}
+                </button>
+                {/* Top-right confirm button so users don't have to scroll to the bottom of the modal */}
+                <button
+                  onClick={handleConfirmCoordinators}
+                  className="px-4 py-2 text-sm rounded-lg bg-blue-700 text-white hover:bg-blue-800 transition-colors flex items-center space-x-2"
+                >
+                  <Check size={16} />
+                  <span>Confirm</span>
+                </button>
+              </div>
               </div>
               
               <div className="p-6 overflow-y-auto max-h-[50vh]">
@@ -495,14 +503,22 @@ export const TeacherPortal: React.FC<TeacherPortalProps> = ({
                     className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
                   />
                 </div>
-                <div className="mt-3 flex justify-end">
-                  <button
-                    onClick={handleToggleSelectAllParticipants}
-                    className="px-4 py-2 text-sm rounded-lg border border-gray-300 text-gray-700 hover:bg-gray-100"
-                  >
-                    {allFilteredParticipantsSelected ? 'Deselect All' : 'Select All'}
-                  </button>
-                </div>
+              <div className="mt-3 flex justify-between items-center">
+                <button
+                  onClick={handleToggleSelectAllParticipants}
+                  className="px-4 py-2 text-sm rounded-lg border border-gray-300 text-gray-700 hover:bg-gray-100"
+                >
+                  {allFilteredParticipantsSelected ? 'Deselect All' : 'Select All'}
+                </button>
+                {/* Top-right confirm button so users don't have to scroll to the bottom of the modal */}
+                <button
+                  onClick={handleConfirmParticipants}
+                  className="px-4 py-2 text-sm rounded-lg bg-blue-700 text-white hover:bg-blue-800 transition-colors flex items-center space-x-2"
+                >
+                  <Check size={16} />
+                  <span>Confirm</span>
+                </button>
+              </div>
               </div>
               
               <div className="p-6 overflow-y-auto max-h-[50vh]">
